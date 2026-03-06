@@ -1,0 +1,9 @@
+{
+  "name": "TikTok Station",
+  "short_name": "TikTok Station",
+  "description": "Practical tech accessories for everyday device users.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb"
+}

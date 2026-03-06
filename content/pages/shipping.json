@@ -1,0 +1,45 @@
+{
+  "title": "Shipping Policy",
+  "slug": "shipping",
+  "last_updated": "2026-03-06",
+  "sections": [
+    {
+      "id": "processing",
+      "heading": "Order Processing",
+      "body": "Orders are processed within 1-2 business days of payment confirmation. Orders placed on weekends or public holidays are processed on the next business day. You will receive a confirmation email with tracking information once your order ships."
+    },
+    {
+      "id": "domestic",
+      "heading": "US Domestic Shipping",
+      "options": [
+        {
+          "method": "Standard Shipping",
+          "carrier": "USPS / UPS",
+          "estimate": "5-7 business days",
+          "cost": "Free on all orders"
+        },
+        {
+          "method": "Expedited Shipping",
+          "carrier": "UPS",
+          "estimate": "2-3 business days",
+          "cost": "$9.99"
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "heading": "International Shipping",
+      "body": "International shipping is not available at this time. We currently ship to US addresses only. We plan to expand to additional countries in a future update."
+    },
+    {
+      "id": "tracking",
+      "heading": "Order Tracking",
+      "body": "A tracking number is emailed to you once your order is dispatched. You can use this number on the carrier's website to follow your shipment. If you do not receive a tracking email within 3 business days of your order, contact us at support@tiktokstation.com."
+    },
+    {
+      "id": "delays",
+      "heading": "Shipping Delays",
+      "body": "Delivery estimates are not guaranteed. Delays can occur due to carrier volume, weather, or customs processing. We are not responsible for carrier delays, but we will assist you in tracking down your order if it is significantly overdue."
+    }
+  ]
+}

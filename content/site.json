@@ -1,0 +1,32 @@
+{
+  "name": "TikTok Station",
+  "tagline": "Tech accessories that simplify your day.",
+  "description": "TikTok Station sells focused, practical tech accessories for everyday device users. Fast shipping, honest descriptions, and a 30-day return window on every order.",
+  "url": "https://tiktokstation.com",
+  "support_email": "support@tiktokstation.com",
+  "currency": "USD",
+  "locale": "en-US",
+  "nav": {
+    "links": [
+      { "label": "Home", "href": "/" },
+      { "label": "Shop", "href": "/store" },
+      { "label": "FAQ", "href": "/store/faq" },
+      { "label": "Shipping", "href": "/store/shipping" },
+      { "label": "Returns", "href": "/store/returns" }
+    ]
+  },
+  "footer": {
+    "links": [
+      { "label": "FAQ", "href": "/store/faq" },
+      { "label": "Shipping Policy", "href": "/store/shipping" },
+      { "label": "Returns Policy", "href": "/store/returns" },
+      { "label": "Contact", "href": "/store/contact" }
+    ],
+    "legal": "\u00a9 2026 TikTok Station. All rights reserved."
+  },
+  "seo": {
+    "default_title": "TikTok Station \u2014 Practical Tech Accessories",
+    "default_description": "Focused tech accessories for everyday device users. Simple checkout, free shipping, 30-day returns.",
+    "og_image": "/images/og-default.jpg"
+  }
+}

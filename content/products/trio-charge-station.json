@@ -1,0 +1,132 @@
+{
+  "id": "trio-charge-station",
+  "name": "Trio Charge Station",
+  "tagline": "One station. Three devices. Fully charged by morning.",
+  "description": "The Trio Charge Station lets you charge your phone, wireless earbuds, and smartwatch simultaneously from a single surface. One cable in, three devices out. Available in matte black and matte white.",
+  "price": 4999,
+  "currency": "USD",
+  "sku_prefix": "TCS",
+  "images": {
+    "hero": "/images/products/trio-charge-station-hero.jpg",
+    "black": "/images/products/trio-charge-station-black.jpg",
+    "white": "/images/products/trio-charge-station-white.jpg",
+    "in_use": "/images/products/trio-charge-station-in-use.jpg"
+  },
+  "variants": [
+    {
+      "id": "TCS-BLK",
+      "color": "Matte Black",
+      "color_hex": "#1a1a1a",
+      "image": "/images/products/trio-charge-station-black.jpg",
+      "in_stock": true
+    },
+    {
+      "id": "TCS-WHT",
+      "color": "Matte White",
+      "color_hex": "#f5f5f5",
+      "image": "/images/products/trio-charge-station-white.jpg",
+      "in_stock": true
+    }
+  ],
+  "specs": {
+    "phone_pad_output": "Up to 15W (Qi-compatible)",
+    "watch_slot_output": "5W magnetic puck (universal fit)",
+    "earbud_cradle_output": "5W",
+    "input": "USB-C 20W adapter (included)",
+    "dimensions": "200mm x 100mm x 12mm",
+    "weight": "210g",
+    "cable_included": true
+  },
+  "compatibility": {
+    "phones": [
+      "iPhone 12 and later (MagSafe-speed requires MagSafe case)",
+      "Samsung Galaxy S21 and later",
+      "Any Qi-compatible Android device"
+    ],
+    "watches": [
+      "Apple Watch Series 4 and later",
+      "Samsung Galaxy Watch 4 and later",
+      "Garmin (with included adapter puck)"
+    ],
+    "earbuds": [
+      "AirPods (2nd gen and later, with wireless charging case)",
+      "AirPods Pro",
+      "Samsung Galaxy Buds series",
+      "Any TWS earbuds with Qi-compatible charging case"
+    ]
+  },
+  "benefits": [
+    {
+      "title": "Charge three devices at once",
+      "body": "Phone, watch, and earbuds — all done by morning with no cable juggling."
+    },
+    {
+      "title": "One cable, clean desk",
+      "body": "A single USB-C cable runs from the wall to the station. Nothing else needed."
+    },
+    {
+      "title": "Works with what you already own",
+      "body": "Qi-compatible phones, most major smartwatches, and all standard TWS earbud cases."
+    }
+  ],
+  "how_it_works": [
+    "Place your phone, watch, and earbuds on their pads.",
+    "Plug the single USB-C cable into the wall.",
+    "Wake up to three fully charged devices."
+  ],
+  "reviews": [
+    {
+      "id": "rev-01",
+      "name": "Alex M.",
+      "rating": 5,
+      "text": "Finally replaced three chargers on my nightstand with one clean station. Setup took 30 seconds.",
+      "verified": true
+    },
+    {
+      "id": "rev-02",
+      "name": "Sarah K.",
+      "rating": 5,
+      "text": "Works perfectly with my iPhone, Apple Watch, and AirPods Pro. Exactly what I needed.",
+      "verified": true
+    },
+    {
+      "id": "rev-03",
+      "name": "James T.",
+      "rating": 4,
+      "text": "Great build quality for the price. Charges all three devices overnight without issues.",
+      "verified": true
+    }
+  ],
+  "problems": [
+    {
+      "problem": "Three tangled cables on your nightstand",
+      "solution": "One station, zero cable clutter"
+    },
+    {
+      "problem": "Hunting for the right charger every night",
+      "solution": "Just place your devices down and sleep"
+    },
+    {
+      "problem": "Packing three chargers for every trip",
+      "solution": "210g — one station fits in any bag"
+    }
+  ],
+  "comparison": [
+    { "feature": "Charge 3 devices at once", "trio": true, "traditional": false, "competitor": true },
+    { "feature": "Price", "trio": "$49.99", "traditional": "$60+ (3 chargers)", "competitor": "$79+" },
+    { "feature": "Cables needed", "trio": "1", "traditional": "3", "competitor": "1" },
+    { "feature": "Cable & adapter included", "trio": true, "traditional": false, "competitor": false },
+    { "feature": "30-day returns", "trio": true, "traditional": false, "competitor": true },
+    { "feature": "Free US shipping", "trio": true, "traditional": false, "competitor": false }
+  ],
+  "stats": {
+    "rating": 4.9,
+    "review_count": 127,
+    "sold_count": 500
+  },
+  "meta": {
+    "title": "Trio Charge Station — Charge Phone, Watch & Earbuds at Once",
+    "description": "Stop rotating cables. The Trio Charge Station charges your phone, smartwatch, and wireless earbuds simultaneously from one desktop station. $49.99, free shipping.",
+    "slug": "trio-charge-station"
+  }
+}

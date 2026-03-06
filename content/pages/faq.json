@@ -1,0 +1,37 @@
+{
+  "title": "Frequently Asked Questions",
+  "slug": "faq",
+  "intro": "Common questions about the Trio Charge Station, ordering, and delivery.",
+  "items": [
+    {
+      "id": "faq-01",
+      "question": "Will this charge my iPhone and Apple Watch at the same time?",
+      "answer": "Yes. The phone pad is Qi-compatible and supports iPhone 12 and later. The watch slot includes a universal magnetic puck that fits Apple Watch Series 4 and later. Both charge simultaneously with no speed reduction."
+    },
+    {
+      "id": "faq-04",
+      "question": "Is the USB-C cable and power adapter included?",
+      "answer": "Yes. The station ships with a 20W USB-C power adapter and a 1.5m USB-C cable. You do not need to supply anything beyond the product in the box."
+    },
+    {
+      "id": "faq-05",
+      "question": "What if it does not work with my setup?",
+      "answer": "We offer a 30-day return window from the date of delivery. If the station does not work with your devices, contact us at support@tiktokstation.com and we will arrange a return and full refund."
+    },
+    {
+      "id": "faq-02",
+      "question": "How fast does the phone pad charge?",
+      "answer": "The phone pad delivers up to 15W for compatible Android devices and up to 7.5W for iPhones using standard Qi output. MagSafe-speed charging requires a MagSafe-compatible case and is not supported by this station."
+    },
+    {
+      "id": "faq-03",
+      "question": "Does it work with my Samsung Galaxy Watch?",
+      "answer": "Yes, Samsung Galaxy Watch 4 and later are compatible. For older Galaxy Watch models, check that your watch supports wireless charging before ordering."
+    },
+    {
+      "id": "faq-06",
+      "question": "Does it work outside the US? What voltage does it support?",
+      "answer": "The included adapter supports 100-240V, 50/60Hz, making it compatible with outlets in the US, EU, UK, and most other regions. A plug adapter may be required depending on your country's outlet type."
+    }
+  ]
+}
